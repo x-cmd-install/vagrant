@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,244 · **Forks**: 4,421 · **Open issues**: 9,658 · **Contributors**: 1,082
+- **Stars**: 27,243 · **Forks**: 4,421 · **Open issues**: 9,658 · **Contributors**: 1,082
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 3 | 1 | 1 | 2 |
-| last60d | 2026-09-30 | 0 | 4 | 4 | 1 | 3 | 6 |
-| 90d | 2026-08-31 | 0 | 4 | 5 | 1 | 7 | 6 |
-| last180d | 2026-06-02 | 0 | 9 | 8 | 3 | 13 | 15 |
-| 360d | 2025-12-04 | 12 | 26 | 18 | 5 | 25 | 42 |
-| last720d | 2024-12-09 | 58 | 96 | 27 | 71 | 54 | 230 |
+| 30d | 2026-10-31 | 0 | 4 | 3 | 0 | 1 | 2 |
+| last60d | 2026-10-01 | 0 | 4 | 4 | 1 | 3 | 6 |
+| 90d | 2026-09-01 | 0 | 4 | 5 | 1 | 7 | 6 |
+| last180d | 2026-06-03 | 0 | 9 | 8 | 3 | 13 | 15 |
+| 360d | 2025-12-05 | 12 | 26 | 17 | 5 | 24 | 42 |
+| last720d | 2024-12-10 | 58 | 96 | 27 | 71 | 54 | 230 |
 
 ## Release assets
 
@@ -72,18 +72,6 @@ Lowest-scoring checks:
 | [vagrant-2.4.9.gem](https://github.com/hashicorp/vagrant/releases/download/v2.4.9/vagrant-2.4.9.gem) | 692.0 KiB | `other` |
 | [vagrant_2.4.9_SHA256SUMS](https://github.com/hashicorp/vagrant/releases/download/v2.4.9/vagrant_2.4.9_SHA256SUMS) | 83 B | `other` |
 | [vagrant_2.4.9_SHA256SUMS.sig](https://github.com/hashicorp/vagrant/releases/download/v2.4.9/vagrant_2.4.9_SHA256SUMS.sig) | 566 B | `other` |
-
-## Distribution status
-
-Reported by **120** distros on [repology.org](https://repology.org/project/vagrant). **14** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.3.7+git20230731.5fc64cde` | ⚠️ outdated |
-| Debian 13 | `2.3.7+git20230731.5fc64cde` | ⚠️ outdated |
-| Fedora rawhide | `2.3.4` | ⚠️ outdated |
-| Nix unstable | `2.4.9` | ✅ latest |
-| Void | `2.4.9` | ✅ latest |
 
 ## Improve this data
 
@@ -94,4 +82,4 @@ Install metadata for vagrant lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:05:59Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:11:46Z._
