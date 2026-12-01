@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,243 · **Forks**: 4,421 · **Open issues**: 9,658 · **Contributors**: 1,082
+- **Stars**: 27,244 · **Forks**: 4,421 · **Open issues**: 9,658 · **Contributors**: 1,082
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 2806 · **Open PRs**: 84 · **Closed issues**: 8982 · **Open issues**: 676 · **Commits**: 17080
+- **Releases**: 191 · **Merged PRs**: 2806 · **Open PRs**: 85 · **Closed issues**: 8982 · **Open issues**: 676 · **Commits**: 17080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 3 | 0 | 1 | 2 |
-| last60d | 2026-10-01 | 0 | 4 | 4 | 1 | 3 | 6 |
-| 90d | 2026-09-01 | 0 | 4 | 5 | 1 | 7 | 6 |
-| last180d | 2026-06-03 | 0 | 9 | 8 | 3 | 13 | 15 |
-| 360d | 2025-12-05 | 12 | 26 | 17 | 5 | 24 | 42 |
-| last720d | 2024-12-10 | 58 | 96 | 27 | 71 | 54 | 230 |
+| 30d | 2026-11-01 | 0 | 4 | 4 | 0 | 1 | 2 |
+| last60d | 2026-10-02 | 0 | 4 | 5 | 1 | 3 | 6 |
+| 90d | 2026-09-02 | 0 | 4 | 6 | 1 | 7 | 6 |
+| last180d | 2026-06-04 | 0 | 9 | 9 | 3 | 13 | 15 |
+| 360d | 2025-12-06 | 11 | 26 | 18 | 5 | 24 | 42 |
+| last720d | 2024-12-11 | 58 | 96 | 28 | 71 | 54 | 230 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for vagrant lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:11:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:33:00Z._
