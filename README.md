@@ -26,7 +26,7 @@ Total: **114,364** lines of code across **1578** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.4 / 10**
+Overall score: **6.2 / 10**
 
 Lowest-scoring checks:
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,244 · **Forks**: 4,421 · **Open issues**: 9,658 · **Contributors**: 1,082
+- **Stars**: 27,245 · **Forks**: 4,423 · **Open issues**: 9,658 · **Contributors**: 1,080
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 4 | 4 | 0 | 1 | 2 |
-| last60d | 2026-10-02 | 0 | 4 | 5 | 1 | 3 | 6 |
-| 90d | 2026-09-02 | 0 | 4 | 6 | 1 | 7 | 6 |
-| last180d | 2026-06-04 | 0 | 9 | 9 | 3 | 13 | 15 |
-| 360d | 2025-12-06 | 11 | 26 | 18 | 5 | 24 | 42 |
-| last720d | 2024-12-11 | 58 | 96 | 28 | 71 | 54 | 230 |
+| 30d | 2026-11-03 | 0 | 2 | 3 | 0 | 1 | 2 |
+| last60d | 2026-10-04 | 0 | 4 | 5 | 1 | 3 | 6 |
+| 90d | 2026-09-04 | 0 | 4 | 6 | 1 | 6 | 6 |
+| last180d | 2026-06-06 | 0 | 9 | 9 | 3 | 13 | 15 |
+| 360d | 2025-12-08 | 11 | 24 | 18 | 5 | 24 | 42 |
+| last720d | 2024-12-13 | 58 | 96 | 28 | 68 | 54 | 230 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for vagrant lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:33:00Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:36:36Z._
