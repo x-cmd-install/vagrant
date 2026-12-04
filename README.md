@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 191 · **Merged PRs**: 2806 · **Open PRs**: 85 · **Closed issues**: 8982 · **Open issues**: 676 · **Commits**: 17080
+- **Releases**: 191 · **Merged PRs**: 2806 · **Open PRs**: 86 · **Closed issues**: 8982 · **Open issues**: 676 · **Commits**: 17080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 2 | 3 | 0 | 1 | 2 |
-| last60d | 2026-10-04 | 0 | 4 | 5 | 1 | 3 | 6 |
-| 90d | 2026-09-04 | 0 | 4 | 6 | 1 | 6 | 6 |
-| last180d | 2026-06-06 | 0 | 9 | 9 | 3 | 13 | 15 |
-| 360d | 2025-12-08 | 11 | 24 | 18 | 5 | 24 | 42 |
-| last720d | 2024-12-13 | 58 | 96 | 28 | 68 | 54 | 230 |
+| 30d | 2026-11-04 | 0 | 2 | 4 | 0 | 1 | 2 |
+| last60d | 2026-10-05 | 0 | 4 | 6 | 1 | 3 | 6 |
+| 90d | 2026-09-05 | 0 | 4 | 7 | 1 | 6 | 6 |
+| last180d | 2026-06-07 | 0 | 9 | 10 | 3 | 13 | 15 |
+| 360d | 2025-12-09 | 11 | 24 | 18 | 5 | 24 | 42 |
+| last720d | 2024-12-14 | 58 | 96 | 29 | 68 | 54 | 230 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for vagrant lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:36:36Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:36:42Z._
